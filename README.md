@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Muhammad Abdullah 👋
 
-<!--
-**mabdullah617142-netizen/mabdullah617142-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Front-End Web Developer from Pakistan
 
-Here are some ideas to get you started:
+I build fast, responsive and professional websites for businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 **Skills:** HTML | CSS | JavaScript
+- 🚀 **Currently learning:** Advanced JavaScript & React
+- 🍕 **Live Project:** [MFC Pizza Website](https://mfc-pizza.vercel.app)
+- 📷 **Instagram:** [@webnova.pk](https://www.instagram.com/webnova.pk)
+- 💼 **LinkedIn:** [Muhammad Abdullah](https://www.linkedin.com/in/muhammad-abdullah-b36b06451)
+- 📩 **Open to Work:** Available for Job & Freelance Projects
+
+---
+
+### 🛠️ Tech Stack
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
